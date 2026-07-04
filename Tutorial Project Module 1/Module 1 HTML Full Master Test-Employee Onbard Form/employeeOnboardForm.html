@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Onboarding</title>
+</head>
+
+<body>
+    <header>
+        <h1>HR Onboarding</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Employee Onboarding Form</h2>
+            <form>
+                <label> Full Name: </label>
+                <input type="text" name="fullName" placeholder="Enter your full name"> <br><br>
+                <label>Create Your Security PIN: </label>
+                <input type="password" name="pin" placeholder="Enter Your PIN"> <br><br>
+                <label>Select Your Onboarding Date: </label>
+                <input type="date" name="onBoardDate"><br>
+                <p>Select your Deepartment:</p>
+                <select>
+                    <option value="inv">Inventory</option>
+                    <option value="disp">Dispatch</option>
+                    <option value="qc">Quality Control</option>
+                </select>
+                <br><br>
+                <div>
+                    <p>Your Shift Preference:</p>
+                    <input type="radio" name="shift" value="day"><label>Day Shift</label>
+                    <input type="radio" name="shift" value="night"><label>Night Shift</label>
+                </div>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

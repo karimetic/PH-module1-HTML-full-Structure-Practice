@@ -1,0 +1,43 @@
+Why we need from, to take information from the user.
+
+to take information we need a basic tag called input tag, which is used to create various types of input fields in a form. The input tag can be used to collect different types of data from the user, such as text, numbers, passwords, email addresses, and more.
+
+to take those information we need to use the input tag opening format the we need to write what type of information it would be 
+like input type = "text" for text input, input type = "number" for numeric input, input type = "email" for email input, and so on.
+
+
+<form>
+  <h2>Desa Ilmu Property Maintenance Report</h2>
+  <br>
+  <h3>Please fill out the form to report your maintenance issue</h3>
+
+  <label>Type Your Name:</label>
+  <input type="text" placeholder="Enter your name here">
+  
+  <br><br>
+
+  <label>Type Your Block and Apartment Details:</label>
+  <input type="text" placeholder="e.g., Block M, M-F06">
+  
+  <br><br>
+
+  <label>Select Issue Type:</label>
+  <select>
+    <option>Plumbing</option>
+    <option>Electrical</option>
+    <option>Others</option>
+  </select> <br><br>
+
+  <label>For 'Other' Issue, Explain In the Box Below:</label>
+  <br>
+  <textarea placeholder="Write your other issue in brief"></textarea> 
+  
+  <br><br>
+
+  <label>Select date when issue occurred:</label>
+  <input type="date">
+  
+  <br><br>
+
+  <button type="submit">Send Report</button>
+</form>

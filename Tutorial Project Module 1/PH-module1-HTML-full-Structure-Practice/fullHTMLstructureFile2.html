@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Property Management Admin Portal</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Desa Ilmu Management Portal</h1>
+      
+      <nav>
+        <ul>
+          <li><a href="#dashboard">Main Dashboard</a></li>
+          <li><a href="#tenant-list">Tenant Directory</a></li>
+          <li><a href="#issue-form">Submit Issue</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <hr> 
+    <main>
+
+      <section id="dashboard">
+        <h2>System Announcements</h2>
+        
+        <p>
+          Welcome to the <strong>newly upgraded</strong> dashboard. <br>
+          <em>Please review all system protocols before proceeding.</em> <br>
+          Server Status: <span style="color: green;">Online and Secure</span>.
+        </p>
+      </section>
+
+      <article>
+        <h3>Upcoming Fire Drill Notice</h3>
+        <p>A mandatory fire drill will occur on Block M tomorrow at 10:00 AM.</p>
+        <footer>
+          <small>Posted by: Safety Officer Fatihah | Date: July 4, 2026</small>
+        </footer>
+      </article>
+
+      <hr>
+
+      <section id="tenant-list">
+        <h2>Recent Tenant Activity</h2>
+        
+        <div>
+          <table>
+            <tr>
+              <th>Apartment Unit</th>
+              <th>Status</th>
+              <th>Last Login</th>
+            </tr>
+            <tr>
+              <td>Block M, M-F06</td>
+              <td>Active</td>
+              <td>Today</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+      <hr>
+
+      <section id="issue-form">
+        <h2>Submit Official Report</h2>
+        
+        <form>
+          
+          <label>Full Name:</label>
+          <input type="text" placeholder="e.g., Md Shahriar Karim"><br><br>
+
+          <label>Contact Email:</label>
+          <input type="email" placeholder="name@example.com"><br><br>
+
+          <label>Admin Access Pin:</label>
+          <input type="password" placeholder="Enter 4-digit pin"><br><br>
+
+          <label>Number of Keys Issued:</label>
+          <input type="number"><br><br>
+
+          <label>Date of Incident:</label>
+          <input type="date"><br><br>
+
+          <p>Are you the registered property owner?</p>
+          <input type="radio" name="owner_status" value="yes"> <label>Yes</label>
+          <input type="radio" name="owner_status" value="no"> <label>No</label><br><br>
+
+          <p>Select required maintenance teams:</p>
+          <input type="checkbox"> <label>Plumbing</label>
+          <input type="checkbox"> <label>Electrical</label>
+          <input type="checkbox"> <label>Security</label><br><br>
+
+          <label>Incident Priority Level:</label>
+          <select>
+            <option>Low Priority</option>
+            <option>High Priority</option>
+            <option>Critical Emergency</option>
+          </select><br><br>
+
+          <label>Detailed Explanation:</label><br>
+          <textarea placeholder="Write full details of the incident here..."></textarea><br><br>
+
+          <button type="submit">Submit Report</button>
+          <button type="reset">Clear Form</button>
+          <button type="button">Print Copy</button>
+
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Copyright 2026. Internal Operations Use Only.</p>
+    </footer>
+
+  </body>
+</html>
